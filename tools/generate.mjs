@@ -39,10 +39,12 @@ const OUT = resolve(option('--out', ROOT));
  * path only when it starts with one of them: files that have no page of their
  * own here (PDFs, images, source files) and addresses that were mistyped.
  *
- * Everything else is left alone, because this address is shared: every other
- * repository of the account with Pages turned on is served under it
- * (github.com/Ajay3007/<name> → ajay3007.github.io/<name>/), and a missing page
- * of one of those has nothing to do with the site that moved.
+ * Any other path never belonged to the site, so there is nowhere to send it:
+ * the reader gets a plain "no page here" with a link to the new address.
+ *
+ * (Other repositories of the account with Pages turned on are served under this
+ * address too, at ajay3007.github.io/<name>/. GitHub answers for those, missing
+ * pages included, from their own repositories; this file is not involved.)
  */
 const SECTIONS = [
   '_astro', 'about', 'about.html', 'apple-touch-icon.png', 'assets', 'axiobyte', 'blog', 'blogs',

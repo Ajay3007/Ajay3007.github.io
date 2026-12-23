@@ -37,9 +37,13 @@ and never overwrites what is already saved there. Nothing is deleted here.
 ## Other sites under this address
 
 Every repository of this account with Pages turned on is served under the same
-address (`ajay3007.github.io/<repository>/`). Those sites did not move and are
-not redirected: `404.html` acts only on the paths listed in `SECTIONS` in
-`tools/generate.mjs`.
+address (`ajay3007.github.io/<repository>/`). Those sites did not move, and
+nothing here touches them: GitHub serves them, missing pages included, from
+their own repositories.
+
+`404.html` redirects only the paths the site itself used, which are listed in
+`SECTIONS` in `tools/generate.mjs`. Any other path gets a plain "no page here"
+with a link to the new address.
 
 ## Changing something
 
