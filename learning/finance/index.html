@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Index | ajdevhub</title>
+<meta name="description" content="💰 Finance Learning Hub Comprehensive documentation for finance-related projects and investment tax management.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Index">
+<meta property="og:description" content="💰 Finance Learning Hub Comprehensive documentation for finance-related projects and investment tax management.">
+<meta property="og:url" content="https://axiobytes.github.io/learning/finance/">
+<meta property="og:site_name" content="ajdevhub">
+<meta property="og:image" content="https://axiobytes.github.io/assets/images/og-default.png">
+<meta property="og:image:alt" content="ajdevhub">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Index">
+<meta name="twitter:description" content="💰 Finance Learning Hub Comprehensive documentation for finance-related projects and investment tax management.">
+<meta name="twitter:image" content="https://axiobytes.github.io/assets/images/og-default.png">
+<link rel="canonical" href="https://axiobytes.github.io/learning/finance/">
+<meta name="referrer" content="origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var site = "https://axiobytes.github.io";
+  var here = location.pathname + location.search + location.hash;
+  try {
+    var names = /^(?:ajdevhub[:_]|ajdev_|theme$|dsa_my_solved$|sd-module-|be-|aiml-|dsa-|p\d[a-z0-9]*[-_](?:ck|launch)[-_])/;
+    var found = [], parts = [], size = 0, i, name, value, part;
+    for (i = 0; i < localStorage.length; i++) {
+      name = localStorage.key(i);
+      if (!names.test(name)) continue;
+      // Reading progress first, so it is the last thing the size limit would drop.
+      if (name === 'ajdevhub:progress:v1') found.unshift(name); else found.push(name);
+    }
+    for (i = 0; i < found.length; i++) {
+      value = localStorage.getItem(found[i]);
+      if (typeof value !== 'string') continue;
+      part = '&s.' + encodeURIComponent(found[i]) + '=' + encodeURIComponent(value);
+      // Far more than the site can save, and far less than a browser accepts.
+      if (size + part.length > 60000) continue;
+      parts.push(part);
+      size += part.length;
+    }
+    if (parts.length) {
+      location.replace(site + '/moved/#to=' + encodeURIComponent(here) + parts.join(''));
+      return;
+    }
+  } catch (e) {}
+  location.replace(site + here);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://axiobytes.github.io/learning/finance/"></noscript>
+<style>html{background:#06080d;color:#aab4c2;font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}body{margin:0;min-height:100vh;display:grid;place-content:center;padding:2rem;text-align:center}a{color:#22d3ee}</style>
+</head>
+<body>
+<p>This page has moved to <a href="https://axiobytes.github.io/learning/finance/">axiobytes.github.io/learning/finance/</a>.</p>
+</body>
+</html>
